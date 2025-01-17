@@ -1,0 +1,1 @@
+This is the Tokyo Seito Kimyo Wiki page
