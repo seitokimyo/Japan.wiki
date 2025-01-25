@@ -1,4 +1,4 @@
-This is the Tokyo Seito Kimyo Wiki page.
+Queste pagine sono dedicate alla raccolta di materiale utile per la visita di Tokyo
 
 # Index
 ## Quartieri Speciali - Wards
